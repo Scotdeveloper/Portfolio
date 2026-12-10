@@ -1,6 +1,6 @@
 # John Mwangi — Developer Portfolio
 
-Responsive single-page portfolio with a persistent dark/light theme.
+Personal portfolio built with HTML, CSS and vanilla JavaScript.
 
 ## Stack
 - Semantic HTML
@@ -14,6 +14,11 @@ Open `index.html` in a browser or serve the folder with a local static server.
 
 ## Deployment
 Configured for Vercel static hosting. The root `index.html` is the entry point; no build command is required.
+
+## Before publishing
+- Check that the project descriptions match the current state of each project.
+- Test the contact form and all external links.
+- Check the layout on a phone and a desktop browser.
 
 ## Production checklist
 - Verify the Formspree endpoint and submit a test message.
